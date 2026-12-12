@@ -1,0 +1,14 @@
+{
+  "name": "hola-mundo-devops",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Aplicación Hola, mundo para práctica final de DevOps CI/CD",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
