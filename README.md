@@ -23,7 +23,7 @@ docker run --rm -p 3000:3000 hola-mundo-devops
 
 ## Configurar GitHub Actions y Docker Hub
 
-1. Crea un repositorio **público** en GitHub llamado `hola-mundo-devops` y sube esta carpeta a la rama `main`.
+1. Este proyecto ya está en el repositorio público `Elmanueld/hola-mundo-devops`, en la rama `main`.
 2. Crea en Docker Hub un repositorio público llamado `hola-mundo-devops`.
 3. En GitHub, abre **Settings → Secrets and variables → Actions** y agrega:
    - `DOCKERHUB_USERNAME`: tu usuario de Docker Hub.
